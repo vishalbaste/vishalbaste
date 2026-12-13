@@ -1,50 +1,49 @@
+<h1 align="center">Hi, I'm Vishal Baste 👋</h1>
+<h3 align="center">Senior Software Engineer &amp; Team Lead · Full Stack · AWS &amp; DevOps</h3>
 
-
-<img  src="https://www.aaditritechnology.com/images/redesign.gif">
-<h1 align="center">Hi 👋, I'm Vishal Baste</h1>
-<h3 align="center">
-Developing robust applications that interact with the backend part of Full Stack applications is my passion as a Full Stack Developer I have extensive experience with website architecture, web design, and web API designs. I focus on improving the stability and speed of my application through a problem-solving mindset. I enjoy working in a team and am a team player</h3>
-
-<img align="right" alt="Coding" width="400" src="https://lyshtechnology.com/admin/assets/img/animation_images/developer.gif">
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sameerbhavar&label=Profile%20views&color=0e75b6&style=flat" alt="sameerbhavar" /> </p>
-
-- 🔭 I’m currently pursuing **Full Stack Developer**
-
-- 🌱 I’m currently learning **Java | Node JS**
- 
-- 💬 Ask me about **Javascript | PHP | Node Js | MySQL | HTML | CSS | Boostrap | Laravel | Codeigniter | Git**
-
-- 📫 How to reach me **vishalbaste726@gmail.com**
-<hr>
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-
-<a href="https://www.linkedin.com/in/vishal-baste/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Vishal Baste" height="30" width="40" /></a>
-</p>
-<hr>
-<h3 align="left">Languages and Tools:</h3>
-
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mySql" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a>
- <a href="https://www.php.net/" target="_blank" rel="noreferrer"> <img src="https://www.php.net/images/logos/php-logo.svg" alt="php" width="40" height="40"/> </a>
- <a href="https://hibernate.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/hibernate/hibernate-icon.svg" alt="hibernet" width="40" height="40"/> </a>
- <a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/bootstrap-4.svg" alt="Bootstrap" width="40" height="40"/> </a>
+<p align="center">
+  <a href="https://vishalbaste.github.io"><img src="https://img.shields.io/badge/Portfolio-vishalbaste.github.io-4070f4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/vishal-baste"><img src="https://img.shields.io/badge/LinkedIn-vishal--baste-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:vishalbaste726@gmail.com"><img src="https://img.shields.io/badge/Email-vishalbaste726%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
+I build web applications end to end, from the database and APIs to the servers and pipelines they run on. I have **4+ years** of professional experience after two development internships, and I lead a small development team at **Progenesis IVF** in Mumbai, India.
 
-## 📊 My Github Stats
-  <br/>
-    <a href="https://github.com/vishalbaste/github-readme-stats"><img alt="Vishal Baste's Github Stats" src="https://github-readme-stats.vercel.app/api?username=vishalbaste&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <a href="https://github.com/vishalbaste/github-readme-stats"><img alt="vishalbaste's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishalbaste&langs_count=8&count_private=true&layout=compact&exclude_repo=vishalbaste.github.io,c3,test,web-Coding,ZaraWeb-Clone&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <br/>
-  <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
+## What I've delivered
 
-<br/>
-<br/>
+- 🧭 Architected an in-house **field-force management platform** with JWT-authenticated REST APIs that replaced two paid SaaS products.
+- 🗺️ Designed a **route and schedule optimization engine** using K-Means clustering and Dijkstra's algorithm on a self-hosted OSRM server.
+- 💰 Cut annual cloud spend by **₹4 lakh+** with an AWS Graviton migration (30–35% lower cost, 25–30% better performance) and rightsizing.
+- 🚀 Built **GitLab CI/CD** pipelines with dev, QA, UAT and production stages across 7+ projects.
+- 🤖 Deployed a **self-hosted LLM** (Ollama with Llama 3.1) on AWS EC2 as a real-time chatbot inside the main application.
+- 👥 Lead the team: code reviews, machine-test evaluations, interviews and mentoring junior developers.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vishalbaste&&theme=tokyonight" alt="vishalbaste" /></p>
+> Most of my professional work lives in private company repositories. This profile shows my personal projects.
 
+## Tech stack
 
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,js,react,nodejs,jquery,bootstrap,mysql,mongodb&perline=9" alt="PHP, Laravel, JavaScript, React, Node.js, jQuery, Bootstrap, MySQL, MongoDB" /><br />
+  <img src="https://skillicons.dev/icons?i=python,aws,linux,ubuntu,nginx,gitlab,git,wordpress,cloudflare&perline=9" alt="Python, AWS, Linux, Ubuntu, Nginx, GitLab, Git, WordPress, Cloudflare" />
+</p>
 
-<!--<a href="https://github.com/vishalbaste/github-readme-activity-graph"><img alt="vishalbaste's Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=vishalbaste&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&hide_border=true" /></a>-->
-<br/>
+Also: CodeIgniter, REST APIs, JWT, CI/CD, DigitalOcean, OSRM, Ollama and LLM integration.
+
+## Live side projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Quick Bank Code](https://quickbankcode.in/) | IFSC code finder for NEFT-enabled bank branches, with 5 lakh+ dynamic pages and a generated image on each page | PHP (GD), MySQL, Nginx, Cloudflare |
+| [Pin Code Finder](https://pincodecheck.com/) | Indian village pincodes, post offices and map locations across 9 lakh+ dynamic pages | PHP, MySQL, Google Maps API |
+
+## On GitHub
+
+- [**birthday-greeter**](https://github.com/vishalbaste/birthday-greeter): PHP cron app that syncs Google Contacts (OAuth 2.0, People API) into MySQL and sends birthday wishes.
+- [**vishalbaste.github.io**](https://github.com/vishalbaste/vishalbaste.github.io): my portfolio website.
+
+## Right now
+
+- 📚 Preparing for the **AWS Certified Solutions Architect – Associate** exam.
+- 🎓 Completed my MCA (2023–2025) alongside full-time work.
+
+💬 Happy to talk about full-stack development, cloud cost optimization and DevOps.
