@@ -7,10 +7,10 @@
 **Full Stack (PHP · Laravel · React · Node.js) &nbsp;|&nbsp; AWS &amp; DevOps &nbsp;|&nbsp; LLM Integration**
 
 <p align="center">
-  <a href="https://vishalbaste.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-vishalbaste.github.io-4070f4?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/vishal-baste"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-vishal--baste-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nd2hpdGUnPjxjaXJjbGUgY3g9JzUnIGN5PSc0LjgnIHI9JzIuNCcvPjxyZWN0IHg9JzIuOScgeT0nOC42JyB3aWR0aD0nNC4yJyBoZWlnaHQ9JzEyLjYnIHJ4PScuNCcvPjxwYXRoIGQ9J005LjYgOC42aDR2MS44Yy42LTEuMSAyLTIuMSA0LjEtMi4xIDQuMiAwIDUgMi44IDUgNi40djYuNWgtNC4ydi01LjhjMC0xLjQgMC0zLjItMi0zLjJzLTIuMyAxLjUtMi4zIDMuMXY1LjlIOS42eicvPjwvc3ZnPg%3D%3D&logoColor=white" /></a>
-  <a href="mailto:vishalbaste726@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-vishalbaste726%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://vishalbaste.github.io/assets/pdf/Vishal_baste_resume.pdf"><img alt="Résumé" src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-0f172a?style=for-the-badge&logo=readdotcv&logoColor=white" /></a>
+  <a href="https://vishalbaste.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-4070f4?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/vishal-baste"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nd2hpdGUnPjxjaXJjbGUgY3g9JzUnIGN5PSc0LjgnIHI9JzIuNCcvPjxyZWN0IHg9JzIuOScgeT0nOC42JyB3aWR0aD0nNC4yJyBoZWlnaHQ9JzEyLjYnIHJ4PScuNCcvPjxwYXRoIGQ9J005LjYgOC42aDR2MS44Yy42LTEuMSAyLTIuMSA0LjEtMi4xIDQuMiAwIDUgMi44IDUgNi40djYuNWgtNC4ydi01LjhjMC0xLjQgMC0zLjItMi0zLjJzLTIuMyAxLjUtMi4zIDMuMXY1LjlIOS42eicvPjwvc3ZnPg%3D%3D&logoColor=white" /></a>
+  <a href="mailto:vishalbaste726@gmail.com"><img alt="Email" src="https://img.shields.io/badge/vishalbaste726%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://vishalbaste.github.io/assets/pdf/Vishal_baste_resume.pdf"><img alt="Résumé" src="https://img.shields.io/badge/R%C3%A9sum%C3%A9_PDF-0f172a?style=for-the-badge&logo=readdotcv&logoColor=white" /></a>
 </p>
 
 📍 Mumbai, India &nbsp;&nbsp;·&nbsp;&nbsp; 💼 4+ years experience &nbsp;&nbsp;·&nbsp;&nbsp; 👥 Leading a development team &nbsp;&nbsp;·&nbsp;&nbsp; 🎓 MCA
